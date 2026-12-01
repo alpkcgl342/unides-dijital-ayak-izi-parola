@@ -10,7 +10,7 @@
 | **Süre** | 5–7 dakika |
 | **Zorluk** | Kolay |
 | **Hedeflenen kazanım** | Sosyal medyada paylaşılan kişisel verilerin kaba kuvvet (brute-force) ve sözlük saldırılarında nasıl kullanıldığı ve 2FA zorunluluğu. |
-| **Sorumlu** | _(doldurulacak)_ |
+| **Sorumlu** | _(Seyit Karakaş)_ |
 | **Son teslim** | 15 Ocak 2027 |
 
 Detaylı görev tanımı: [docs/gorev-tanimi.pdf](docs/gorev-tanimi.pdf)
